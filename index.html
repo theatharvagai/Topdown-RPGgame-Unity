@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>ReForge: Shards of the Ember Crown</title>
+<meta name="claude:search" content="ReForge is a top-down pixel-art action RPG you play in the browser, on phone or desktop. You explore a village, a forest, dark caves and burning ruins, fight slimes, bats, wolves, skeletons and three bosses with a sword, dash and fire magic, and collect three shards to reforge a broken crown. It looks like a retro 16-bit adventure game with chiptune music, touch joystick controls, shops, side quests and saving.">
+<meta name="description" content="A top-down pixel-art action RPG. Find the three Ember Shards and reforge the crown.">
+<meta name="theme-color" content="#0a0710">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="screen" aria-label="Game screen"></canvas>
+<div id="loading">Forging the world...</div>
+
+<div id="touch" hidden>
+  <div id="stickZone"><div id="stickBase"><div id="stickKnob"></div></div></div>
+  <div id="btns">
+    <button id="bY" class="b small" data-act="y" aria-label="Potion"><span>POT</span></button>
+    <button id="bX" class="b small" data-act="x" aria-label="Magic"><span>MAG</span></button>
+    <button id="bB" class="b mid" data-act="b" aria-label="Dash"><span>DASH</span></button>
+    <button id="bA" class="b big" data-act="a" aria-label="Attack"><span>ATK</span></button>
+  </div>
+  <button id="bMenu" class="b menu" data-act="start" aria-label="Menu"><span>II</span></button>
+</div>
+
+<noscript>This game needs JavaScript turned on.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
